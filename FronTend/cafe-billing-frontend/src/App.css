@@ -1,0 +1,608 @@
+/* ===========================
+   GLOBAL
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #f4f6f9;
+}
+
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.top-navbar {
+
+    height: 70px;
+
+    width: 100%;
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    background: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 25px;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+
+    z-index: 1000;
+}
+
+
+.navbar-brand {
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    color: #1f2937;
+
+}
+
+
+.navbar-right {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+}
+
+
+.navbar-date,
+.navbar-user {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #374151;
+
+    font-weight: 500;
+
+}
+
+
+.navbar-user svg {
+
+    font-size: 28px;
+
+    color: #2563eb;
+
+}
+
+
+.logout-btn {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    background: #dc3545;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 18px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+.logout-btn:hover {
+
+    background: #bb2d3b;
+
+}
+
+
+/* ===========================
+   SIDEBAR
+=========================== */
+
+
+.sidebar {
+
+    position: fixed;
+
+    top: 70px;
+
+    left: 0;
+
+    width: 250px;
+
+    height: calc(100vh - 70px);
+
+    background: #1f2937;
+
+    color: white;
+
+    padding: 20px;
+
+    overflow: hidden;
+
+    z-index: 900;
+
+}
+
+
+/* LOGO */
+
+
+.sidebar-logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: white;
+
+    font-size: 26px;
+
+    font-weight: bold;
+
+    margin-bottom: 35px;
+
+}
+
+
+.logo-icon {
+
+    color: #ffc107;
+
+    font-size: 32px;
+
+}
+
+
+/* MENU */
+
+
+.sidebar-menu {
+
+    list-style: none;
+
+    padding: 0;
+
+    margin: 0;
+
+}
+
+
+.sidebar-menu li {
+
+    margin-bottom: 10px;
+
+}
+
+
+
+.sidebar-menu a {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    width: 100%;
+
+    padding: 13px 15px;
+
+    color: #d1d5db;
+
+    text-decoration: none;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+
+    font-weight: 500;
+
+    transition: all 0.3s ease;
+
+}
+
+
+
+.sidebar-menu a:hover {
+
+    background: #2563eb;
+
+    color: white;
+
+    transform: translateX(8px);
+
+}
+
+
+
+.sidebar-menu a.active {
+
+    background: #2563eb;
+
+    color: white;
+
+    box-shadow: 0 4px 12px rgba(37,99,235,0.4);
+
+}
+
+
+
+.menu-icon {
+
+    width: 25px;
+
+    display: flex;
+
+    justify-content: center;
+
+    font-size: 20px;
+
+}
+
+
+
+/* ===========================
+   MAIN CONTENT
+=========================== */
+
+
+.main-content {
+
+    margin-left: 250px;
+
+    padding: 95px 25px 25px;
+
+    min-height: 100vh;
+
+    background: #f4f6f9;
+
+}
+
+
+
+/* ===========================
+   CARDS
+=========================== */
+
+
+.card {
+
+    border: none;
+
+    border-radius: 15px;
+
+    background: white;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+
+}
+
+
+.card:hover {
+
+    transform: translateY(-4px);
+
+}
+
+
+
+/* ===========================
+   TABLES
+=========================== */
+
+
+.table {
+
+    background: white;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+}
+
+
+.table thead {
+
+    background: #1f2937;
+
+    color: white;
+
+}
+
+
+.table tbody tr:hover {
+
+    background: #f8f9fa;
+
+}
+
+
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+
+.btn {
+
+    border-radius: 8px !important;
+
+}
+
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+
+@media(max-width:768px) {
+
+
+    .sidebar {
+
+        width: 210px;
+
+    }
+
+
+    .main-content {
+
+        margin-left: 210px;
+
+    }
+
+
+    .navbar-brand {
+
+        font-size: 18px;
+
+    }
+
+
+    .navbar-date {
+
+        display: none;
+
+    }
+
+}
+/* ===========================
+   CHARTS
+=========================== */
+
+.chart-card {
+
+    background: white;
+
+    border-radius: 18px;
+
+    padding: 20px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+
+    margin-bottom: 20px;
+
+}
+
+.chart-card h5 {
+
+    margin-bottom: 20px;
+
+    font-weight: 600;
+
+    color: #1f2937;
+
+}
+/* ===========================
+   POS MENU CARDS
+=========================== */
+
+.menu-card {
+
+    background: white;
+
+    border-radius: 15px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+
+    height: 100%;
+
+}
+
+.menu-card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+.menu-card .menu-icon {
+
+    font-size: 40px;
+
+    color: #2563eb;
+
+    margin-bottom: 15px;
+
+}
+
+.menu-card h5 {
+
+    font-weight: 600;
+
+}
+
+.menu-card h4 {
+
+    color: #16a34a;
+
+    margin: 15px 0;
+
+}
+
+
+/* ===========================
+   ORDER ITEMS
+=========================== */
+
+.order-item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 15px;
+
+    background: #f8fafc;
+
+    border-radius: 10px;
+
+    margin-bottom: 12px;
+
+}
+
+.qty-controls {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+.qty-controls span {
+
+    font-weight: 600;
+
+    min-width: 20px;
+
+    text-align: center;
+
+}
+.total-card{
+
+    background:#2563eb;
+
+    color:white;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    text-align:center;
+
+    margin-top:20px;
+
+    margin-bottom:20px;
+
+}
+
+.total-card h2{
+
+    margin-top:10px;
+
+    font-size:36px;
+
+    font-weight:bold;
+
+}
+/* ===========================
+   CATEGORY FILTER
+=========================== */
+
+.category-buttons {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin: 20px 0;
+
+}
+
+.category-btn {
+
+    border: none;
+
+    padding: 10px 18px;
+
+    border-radius: 25px;
+
+    background: #e5e7eb;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+    font-weight: 600;
+
+}
+
+.category-btn:hover {
+
+    background: #2563eb;
+
+    color: white;
+
+}
+
+.active-category {
+
+    background: #2563eb;
+
+    color: white;
+
+}
+
+.menu-image{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    display:block;
+}
